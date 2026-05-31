@@ -1,0 +1,9 @@
+{
+  "name": "archat",
+  "version": "0.1.0",
+  "dependencies": [
+    "boost-system",
+    "fmt",
+    "boost-headers"
+  ]
+}
